@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "elpibe",
+    "name": "El Pibe",
+    "description": "Agrega un NPC que explora y te sigue.",
+    "version": "1.0.0",
+    "mcversion": "1.12.2"
+  }
+]

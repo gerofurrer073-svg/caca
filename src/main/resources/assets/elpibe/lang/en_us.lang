@@ -1,0 +1,14 @@
+entity.elpibe.pibe.name=El Pibe
+item.elpibe.spawn_pibe.name=El Pibe Spawn Egg
+msg.elpibe.follow=%s: Sure, I'll follow you.
+msg.elpibe.stay=%s: OK, I'll wait here.
+msg.elpibe.wander=%s: I'm going for a walk.
+msg.elpibe.busy=%s: I'm with someone else right now.
+msg.elpibe.thanks=%s: Thanks!
+subtitles.elpibe.ambient=El Pibe mumbles
+subtitles.elpibe.greet=El Pibe says hi
+subtitles.elpibe.follow=El Pibe agrees to follow
+subtitles.elpibe.stay=El Pibe stays
+subtitles.elpibe.wander=El Pibe wanders off
+subtitles.elpibe.hurt=El Pibe hurts
+subtitles.elpibe.death=El Pibe dies

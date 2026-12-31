@@ -1,0 +1,52 @@
+{
+  "pibe.ambient": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.ambient",
+    "sounds": [
+      "elpibe:ambient1",
+      "elpibe:ambient2"
+    ]
+  },
+  "pibe.greet": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.greet",
+    "sounds": [
+      "elpibe:greet"
+    ]
+  },
+  "pibe.follow": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.follow",
+    "sounds": [
+      "elpibe:follow"
+    ]
+  },
+  "pibe.stay": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.stay",
+    "sounds": [
+      "elpibe:stay"
+    ]
+  },
+  "pibe.wander": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.wander",
+    "sounds": [
+      "elpibe:wander"
+    ]
+  },
+  "pibe.hurt": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.hurt",
+    "sounds": [
+      "elpibe:hurt"
+    ]
+  },
+  "pibe.death": {
+    "category": "neutral",
+    "subtitle": "subtitles.elpibe.death",
+    "sounds": [
+      "elpibe:death"
+    ]
+  }
+}

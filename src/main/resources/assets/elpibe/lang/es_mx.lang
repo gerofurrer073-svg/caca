@@ -1,0 +1,14 @@
+entity.elpibe.pibe.name=El Pibe
+item.elpibe.spawn_pibe.name=Huevo de El Pibe
+msg.elpibe.follow=%s: Dale, te sigo.
+msg.elpibe.stay=%s: Listo, te espero acá.
+msg.elpibe.wander=%s: Voy a dar una vuelta.
+msg.elpibe.busy=%s: Ahora estoy con otra persona.
+msg.elpibe.thanks=%s: ¡Gracias!
+subtitles.elpibe.ambient=El Pibe murmura
+subtitles.elpibe.greet=El Pibe saluda
+subtitles.elpibe.follow=El Pibe acepta seguirte
+subtitles.elpibe.stay=El Pibe se queda
+subtitles.elpibe.wander=El Pibe se va a pasear
+subtitles.elpibe.hurt=El Pibe se queja
+subtitles.elpibe.death=El Pibe cae
